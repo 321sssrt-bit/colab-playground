@@ -1,3 +1,6 @@
+<h1 align="center">Development Paused</h1>
+<p align="center"><strong>Development in this repository is paused while its direction is being reconsidered. Work is expected to resume around December 7, 2026.</strong></p>
+
 <div align="center">
 
 <img src="assets/icon/icon.svg" alt="Colab Playground icon: a light lightning bolt on a dark tile" width="128" />
